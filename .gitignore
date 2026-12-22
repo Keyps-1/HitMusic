@@ -1,0 +1,8 @@
+# Veri dosyaları depoya konmaz; notebook Kaggle'dan indirir
+*.csv
+data/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
